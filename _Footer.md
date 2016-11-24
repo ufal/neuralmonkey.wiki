@@ -1,0 +1,1 @@
+![Ape is not a Monkey](http://ufallab.ms.mff.cuni.cz/~helcl/gorila.png)
